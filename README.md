@@ -1,4 +1,4 @@
-# S-DES 教学实现（Python）
+# S-DES 实现（Python）
 
 本项目按照作业要求实现了教学版 S-DES（Simplified DES）算法，包含：
 - 核心加/解密库（密钥扩展、两轮 F 函数、IP 与逆置换等）
